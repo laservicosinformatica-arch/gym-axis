@@ -1,0 +1,43 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #172621;
+  background: #f2f5f1;
+  font-synthesis: none;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+.shell { display: grid; grid-template-columns: 230px minmax(0, 1fr); min-height: 100vh; }
+aside { background: #172621; padding: 24px 16px; color: white; }
+.brand { display: flex; align-items: center; gap: 12px; margin: 0 0 32px 6px; font-size: 20px; font-weight: 750; }
+.brand span { border-radius: 9px; padding: 8px; color: #172621; background: #d2f799; font-size: 14px; }
+nav { display: grid; gap: 6px; }
+nav button { color: #e7eee9; background: transparent; border-color: transparent; text-align: left; }
+nav button:hover, nav button[aria-current] { background: #30483d; color: white; }
+main { width: min(100%, 1150px); padding: clamp(20px, 5vw, 64px); }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+h1 { margin: 0; font-size: clamp(30px, 5vw, 48px); letter-spacing: -.05em; }
+h2 { margin: 0 0 20px; font-size: 19px; }
+p { margin: 8px 0 0; color: #4b6055; }
+button, input, select { font: inherit; }
+button { cursor: pointer; padding: 9px 13px; border: 1px solid #c9d5ce; border-radius: 8px; background: white; color: #172621; }
+button:hover { background: #edf4ef; }
+button:disabled { cursor: wait; opacity: .6; }
+.primary { background: #234538; border-color: #234538; color: white; }
+.primary:hover { background: #35614f; }
+.panel { padding: 20px; border: 1px solid #d7e1d8; background: white; border-radius: 14px; margin-bottom: 18px; }
+.fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 18px; }
+label { display: grid; gap: 7px; font-size: 14px; font-weight: 600; }
+input, select { border: 1px solid #baccc1; border-radius: 7px; padding: 8px 10px; min-width: 0; width: 100%; }
+.search { max-width: 340px; margin-bottom: 16px; }
+.actions { display: flex; gap: 8px; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+td, th { text-align: left; padding: 10px; border-bottom: 1px solid #e0e9e2; }
+th { background: #f2f5f1; font-size: 14px; }
+.error { color: #9c2b27; margin-bottom: 16px; }
+:focus-visible { outline: 3px solid #6b9c4a; outline-offset: 2px; }
+@media (max-width: 650px) {
+  .shell { grid-template-columns: minmax(0, 1fr); }
+  .brand { margin-bottom: 12px; }
+  nav { display: flex; flex-wrap: wrap; }
+}
